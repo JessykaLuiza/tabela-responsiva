@@ -60,11 +60,10 @@
 
             /* Estilos para tornar a tabela responsiva */
 
-            @media (max-width: 600px) {
+            @media (max-width: 750px) {
                 table {
                     width: 100%;
                     border-collapse: collapse;
-                    
                 }
 
                 thead {
